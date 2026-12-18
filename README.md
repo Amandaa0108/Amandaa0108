@@ -61,24 +61,24 @@
 
 ## 🌾 The farm hands
 
-Four programs, each with an animal in charge. Written in C++, no extra libraries needed.
+Four programs, each with an animal in charge. **Click an animal to visit its program**, or see [the whole barn](https://github.com/Amandaa0108/farm-tools).
 
 <table>
   <tr>
-    <td align="center" width="130"><img src="./assets/sheep.gif" width="110" alt="A hopping sheep"></td>
-    <td><b>Baa-lendar</b><br>Order schedule. Shows what is late, what is due soon, and how much left on time.</td>
+    <td align="center" width="130"><a href="https://github.com/Amandaa0108/farm-tools/tree/main/apps/schedule#readme"><img src="./assets/sheep.gif" width="110" alt="A hopping sheep"></a></td>
+    <td><a href="https://github.com/Amandaa0108/farm-tools/tree/main/apps/schedule#readme"><b>Baa-lendar</b></a><br>Order schedule. Shows what is late, what is due soon, and how much left on time.</td>
   </tr>
   <tr>
-    <td align="center"><img src="./assets/alpaca.gif" width="100" alt="A pink alpaca carrying a parcel"></td>
-    <td><b>Al-pack-a</b><br>Packing list generator. Reads the order from an ERP page and checks it against the item list.</td>
+    <td align="center"><a href="https://github.com/Amandaa0108/farm-tools/tree/main/apps/pkl#readme"><img src="./assets/alpaca.gif" width="100" alt="A pink alpaca carrying a parcel"></a></td>
+    <td><a href="https://github.com/Amandaa0108/farm-tools/tree/main/apps/pkl#readme"><b>Al-pack-a</b></a><br>Packing list generator. Reads the order from an ERP page and checks it against the item list.</td>
   </tr>
   <tr>
-    <td align="center"><img src="./assets/duck.gif" width="90" alt="A duck in a straw hat"></td>
-    <td><b>Quackotation</b><br>Quotation maker. Turns an item list into a clean quotation with pictures, prices and lead times.</td>
+    <td align="center"><a href="https://github.com/Amandaa0108/farm-tools/tree/main/apps/quotation#readme"><img src="./assets/duck.gif" width="90" alt="A duck in a straw hat"></a></td>
+    <td><a href="https://github.com/Amandaa0108/farm-tools/tree/main/apps/quotation#readme"><b>Quackotation</b></a><br>Quotation maker. Turns an item list into a clean quotation with pictures, prices and lead times.</td>
   </tr>
   <tr>
-    <td align="center"><img src="./assets/capybara.gif" width="110" alt="A capybara with a magnifying glass"></td>
-    <td><b>Checkybara</b><br>Item list checker. Finds wrong sizes, double codes and missing details, and compares two lists.</td>
+    <td align="center"><a href="https://github.com/Amandaa0108/farm-tools/tree/main/apps/itemcheck#readme"><img src="./assets/capybara.gif" width="110" alt="A capybara with a magnifying glass"></a></td>
+    <td><a href="https://github.com/Amandaa0108/farm-tools/tree/main/apps/itemcheck#readme"><b>Checkybara</b></a><br>Item list checker. Finds wrong sizes, double codes and missing details, and compares two lists.</td>
   </tr>
 </table>
 
