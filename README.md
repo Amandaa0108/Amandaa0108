@@ -61,12 +61,12 @@
 
 ## 🌾 The farm hands
 
-Four programs, each with an animal in charge. **Click an animal to visit its program**, or see [the whole barn](https://github.com/Amandaa0108/farm-tools).
+Five programs, each with an animal in charge. **Click an animal to visit its program**, or see [the whole barn](https://github.com/Amandaa0108/farm-tools).
 
 <table>
   <tr>
     <td align="center" width="130"><a href="https://github.com/Amandaa0108/farm-tools/tree/main/apps/schedule#readme"><img src="./assets/sheep.gif" width="110" alt="A hopping sheep"></a></td>
-    <td><a href="https://github.com/Amandaa0108/farm-tools/tree/main/apps/schedule#readme"><b>Baa-lendar</b></a><br>Order schedule. Shows what is late, what is due soon, and how much left on time.</td>
+    <td><a href="https://github.com/Amandaa0108/farm-tools/tree/main/apps/schedule#readme"><b>Baa-lendar</b></a><br>Order schedule. Shows the week, the month, what is late, and who makes it.</td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/Amandaa0108/farm-tools/tree/main/apps/pkl#readme"><img src="./assets/alpaca.gif" width="100" alt="A pink alpaca carrying a parcel"></a></td>
@@ -80,7 +80,13 @@ Four programs, each with an animal in charge. **Click an animal to visit its pro
     <td align="center"><a href="https://github.com/Amandaa0108/farm-tools/tree/main/apps/itemcheck#readme"><img src="./assets/capybara.gif" width="110" alt="A capybara with a magnifying glass"></a></td>
     <td><a href="https://github.com/Amandaa0108/farm-tools/tree/main/apps/itemcheck#readme"><b>Checkybara</b></a><br>Item list checker. Finds wrong sizes, double codes and missing details, and compares two lists.</td>
   </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/Amandaa0108/farm-tools/tree/main/apps/tracker#readme"><img src="./assets/bee.gif" width="108" alt="A round bee with a checklist"></a></td>
+    <td><a href="https://github.com/Amandaa0108/farm-tools/tree/main/apps/tracker#readme"><b>Bee-velopment</b></a><br>Development tracker. Compares supplier quotes and shows which new item is stuck, and with whom.</td>
+  </tr>
 </table>
+
+<p align="center"><sub>Templates only. Every code, name and price in them is an example.</sub></p>
 
 ## 🌷 What I'm growing
 
